@@ -34,7 +34,7 @@ Adobe Analytics).
 
 ## Files
 
-- `entry.png` — the 1024×1024 JPEG front page (328,834 bytes)
+- `entry.png` — the 1024×1024 JPEG front page (327,393 bytes)
 - `main.ts` — the entry program (Node 22, stdlib only)
 - `draw.py` — the script that drew the image (kept for reference; not
   part of the graded program)

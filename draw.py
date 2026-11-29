@@ -97,7 +97,7 @@ y = kicker("MYANMAR  —  THREE DAYS OF AIRSTRIKES", M, y + 4, W - 2 * M)
 y = headline("WEDDING BOMBED AS MYANMAR STRIKES KILL ABOUT 60 IN THREE DAYS",
              font(SERIF_B, 40), M, y + 2, W - 2 * M, leading=45)
 y = para("21 dead, five of them children, as a bomb hits a wedding house "
-         "in Moe Bye; a school in Magway and a market in Rakhine are also struck.",
+         "in Moe Bye - the deadliest of three strikes in as many days.",
          font(SERIF, 18), M, y + 4, W - 2 * M, leading=24)
 y += 4
 # left: lead body; right: by-the-numbers box
